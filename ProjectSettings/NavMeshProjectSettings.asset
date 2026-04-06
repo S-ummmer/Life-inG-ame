@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+NavMeshProjectSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  areas:
+  - name: Walkable
+    cost: 1
+  - name: Not Walkable
+    cost: 1
+  - name: Grass
+    cost: 2
+  - name: Mud
+    cost: 3
+  - name: Sand
+    cost: 4
+  - name: Snow
+    cost: 5
+  - name: Ice
+    cost: 6
+  - name: Water
+    cost: 7
+  - name: Lava
+    cost: 8
+  - name: Jump
+    cost: 2
+  m_LayerBuildFlags:
+  - name: Default
+    bBuildEnabled: 1
+  - name: Do Not Build
+    bBuildEnabled: 0
+  m_DefaultAgentTypeID: -887442657
+  m_DefaultBuildSettings: 1
+  m_DefaultAgentTypeID: -887442657
+  m_BakeResolution: 40
+  m_AgentRadius: 0.5
+  m_AgentHeight: 1
+  m_AgentSlope: 45
+  m_AgentClimb: 0.75
+  m_LedgeDropHeight: 0
+  m_MaxJumpAcrossDistance: 0
+  m_MinRegionArea: 2
+  m_HandTileSize: 0.25
+  m_SpatialAccuracy: 1.3333334
+  m_S Generation: 0
+  m_AdvancedSettings:
+    m_MaxNearestMonsters: 20
+    m_MaxVoxelRadius: 1.5
+    m_MinRegionSize: 64
+    m_MultipleAgentTypes: 0

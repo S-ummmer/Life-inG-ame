@@ -1,0 +1,6 @@
+{
+    "m_Settings": [
+        "Standalone: com.unity.inputsystem::EnableInputBackends=1",
+        "Standalone: com.unity.inputsystem::EnableTouchEvents=1"
+    ]
+}
